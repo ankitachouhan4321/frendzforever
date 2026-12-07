@@ -3408,6 +3408,15 @@ footer end */
     cursor: not-allowed;
 }
 
+#frProductWrapper > .fr-hidden {
+    display: none !important;
+}
+
+.fr-product-tabs .fr-tab {
+    cursor: pointer;
+    pointer-events: auto;
+}
+
 /* Responsive */
 @media (max-width: 1199px) {
     .fr-product-section .container-fluid {
