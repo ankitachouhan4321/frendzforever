@@ -350,7 +350,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
         // testimonial section end
 
-		<!-- category start -->
+		//  category start
 
         document.addEventListener("DOMContentLoaded", function () {
             const categorySwiper = new Swiper(".tf-category-swiper", {
