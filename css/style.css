@@ -29,7 +29,7 @@ a{
     border: 1px solid var(--tf-primary);
     color: var(--tf-primary);
     font-size: 14px;
-    font-weight: 500;
+    font-weight: 600;
     padding: 10px 20px;
     border-radius: 30px;
     text-decoration: none;
@@ -290,9 +290,9 @@ li .active{
 
 
 .why-choose-section {
-  padding: 7rem 0;
+  background: #f9f9f9;
 }
-.why-choose-section .img-wrap:before {
+/* .why-choose-section .img-wrap:before {
   position: absolute;
   content: "";
   width: 255px;
@@ -302,7 +302,7 @@ li .active{
   background-size: contain;
   transform: translate(-40%, -40%);
   z-index: -1;
-}
+} */
 .why-choose-section .img-wrap img {
   border-radius: 20px;
 }
@@ -975,6 +975,8 @@ color: var(--tf-black);
   .tf-icons {
     gap: 12px;
   }
+
+
 }
 
 /* Mobile Navigation */
@@ -3213,13 +3215,14 @@ footer end */
 .fr-tab {
     border: none;
     background: transparent;
-    color: #888;
+    color: var(--primary);
     font-size: 13px;
     font-weight: 600;
     padding: 10px 15px;
     border-radius: 50px;
     cursor: pointer;
     transition: all .3s ease;
+    border :1px solid var(--primary, #10446d);
 }
 
 .fr-tab:hover {
@@ -3796,3 +3799,367 @@ footer end */
     }
 
     /* seo end */
+
+    /* fixed start *//* =====================================
+   Frendz Forever - Fixed Contact Dock
+===================================== */
+
+.ff-contact-dock {
+
+    --ff-blue: #12446b;
+    --ff-light-blue: #197da5;
+    --ff-orange: #ffb448;
+    --ff-green: #25d366;
+
+    right: 0;
+    top: 60%;
+    transform: translateY(-50%);
+    width: 78px;
+    z-index: 1050;
+    background: var(--ff-blue);
+    border-radius: 16px 0 0 16px;
+    overflow: hidden;
+    box-shadow: -5px 6px 25px rgba(18, 68, 107, 0.22);
+
+}
+
+/* Brand Colour Strip */
+
+.ff-contact-strip {
+
+    height: 5px;
+    background: linear-gradient(
+        to right,
+        var(--ff-orange) 50%,
+        #10a54a 50%
+    );
+
+}
+
+/* Contact Items */
+
+.ff-dock-item {
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 16px 5px;
+    color: #ffffff;
+    text-decoration: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    transition: background 0.3s ease;
+
+}
+
+.ff-dock-item:last-child {
+
+    border-bottom: none;
+
+}
+
+/* Icons */
+
+.ff-dock-item i {
+
+    font-size: 27px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+
+}
+
+/* Contact Labels */
+
+.ff-dock-item span {
+
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    color: #ffffff;
+
+}
+
+/* Individual Icon Colours */
+
+.ff-dock-whatsapp i {
+
+    color: #52e68b;
+
+}
+
+.ff-dock-call i {
+
+    color: #ffffff;
+
+}
+
+.ff-dock-message i {
+
+    color: var(--ff-orange);
+
+}
+
+/* Animated Side Indicator */
+
+.ff-dock-item::before {
+
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 0;
+    background: var(--ff-orange);
+    border-radius: 0 4px 4px 0;
+    transform: translateY(-50%);
+    transition: height 0.3s ease;
+
+}
+
+/* Hover Effect */
+
+.ff-dock-item:hover,
+.ff-dock-item:focus-visible {
+
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+
+}
+
+.ff-dock-item:hover::before,
+.ff-dock-item:focus-visible::before {
+
+    height: 35px;
+
+}
+
+.ff-dock-item:hover i {
+
+    transform: translateY(-3px) scale(1.08);
+
+}
+
+.ff-dock-whatsapp:hover::before {
+
+    background: var(--ff-green);
+
+}
+
+.ff-dock-item:focus-visible {
+
+    outline: 2px solid #ffffff;
+    outline-offset: -4px;
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    .ff-contact-dock {
+
+        width: 60px;
+        top: auto;
+        bottom: calc(90px + env(safe-area-inset-bottom, 0px));
+        transform: none;
+        border-radius: 12px 0 0 12px;
+
+    }
+
+    .ff-dock-item {
+
+        padding: 12px 4px;
+        gap: 5px;
+
+    }
+
+    .ff-dock-item i {
+
+        font-size: 22px;
+
+    }
+
+    .ff-dock-item span {
+
+        font-size: 9px;
+
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ff-dock-item,
+    .ff-dock-item i,
+    .ff-dock-item::before {
+
+        transition: none;
+
+    }
+
+}
+    /* fixed end */
+
+    /* bottom-top start */
+
+    /* =====================================
+   Frendz Forever - Back To Top Button
+===================================== */
+
+.ff-back-to-top {
+    --ff-blue: #12446b;
+    --ff-sky: #197da5;
+    --ff-orange: #ffb448;
+    --ff-green: #10a54a;
+
+    right: 20px;
+    bottom: 20px;
+    width: 52px;
+    height: 52px;
+    z-index: 1040;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    background: linear-gradient(
+        145deg,
+        var(--ff-sky),
+        var(--ff-blue)
+    );
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(18, 68, 107, 0.25);
+    cursor: pointer;
+    overflow: hidden;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.35s ease;
+}
+
+/* Show Button */
+
+.ff-back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Arrow Icon */
+
+.ff-back-to-top i {
+    font-size: 25px;
+    line-height: 1;
+    margin-bottom: 5px;
+    transition: transform 0.3s ease;
+}
+
+/* Brand Colour Line */
+
+.ff-top-brand-line {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 22px;
+    height: 3px;
+    border-radius: 5px;
+    background: linear-gradient(
+        to right,
+        var(--ff-orange) 50%,
+        var(--ff-green) 50%
+    );
+}
+
+/* Hover Effect */
+
+.ff-back-to-top:hover {
+    background: var(--ff-blue);
+    color: #ffffff;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(18, 68, 107, 0.35);
+}
+
+.ff-back-to-top:hover i {
+    transform: translateY(-3px);
+}
+
+.ff-back-to-top:active {
+    transform: scale(0.95);
+}
+
+.ff-back-to-top:focus-visible {
+    outline: 3px solid var(--ff-orange);
+    outline-offset: 3px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    .ff-back-to-top {
+        width: 44px;
+        height: 44px;
+        right: 14px;
+        bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+        border-radius: 13px;
+    }
+
+    .ff-back-to-top i {
+        font-size: 21px;
+    }
+
+    .ff-top-brand-line {
+        width: 18px;
+        bottom: 6px;
+        height: 2px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ff-back-to-top,
+    .ff-back-to-top i {
+        transition: none;
+    }
+
+}
+
+/* bottom-top end */
+
+
+/* counter-section start */
+.stat-box {
+  /* background: #111827; */
+  color: black;
+  padding: 30px 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.stat-box:hover {
+  transform: translateY(-8px);
+}
+
+.stat-box .icon {
+  font-size: 40px;
+  color: var(--primary);
+}
+
+.counter {
+  font-size: 40px;
+  font-weight: 700;
+  color: black;
+}
+
+.stat-box p {
+  font-size: 18px;
+  color: black;
+  margin-top: 5px;
+}
+
+/* counter-section end */
