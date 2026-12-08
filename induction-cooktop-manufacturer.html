@@ -185,13 +185,16 @@ electric induction cooktop,
 				<a href="contact.html" class="tf-nav-link">
 					Contact Us
 				</a>
-
+<a href="img/catelogue.pdf" class="main-btn head-first tf-enquiry-btn">
+					Download Catalogue
+					<i class="fa-solid fa-arrow-right"></i>
+				</a>
 			</nav>
 
 			<!-- Right Enquiry Button -->
 			<div class="tf-header-actions">
 
-				<a href="img/catelogue.pdf" class="main-btn tf-enquiry-btn">
+				<a href="img/catelogue.pdf" class="main-btn head-sec tf-enquiry-btn">
 					Download Catalogue
 					<i class="fa-solid fa-arrow-right"></i>
 				</a>
@@ -576,7 +579,7 @@ No flames, no fuss — just instant heat, precise temperature control, and effor
                     </div>
                 </div>
 
-                <!-- Column 3: Our Products -->
+               <!-- Column 3: Our Products -->
                 <div class="col-6 col-md-3 col-lg-2">
                     <div class="fr-footer-column">
 
@@ -585,7 +588,7 @@ No flames, no fuss — just instant heat, precise temperature control, and effor
                         <ul class="fr-footer-links">
 
                             <li>
-                                <a href="ceiling-fans-coolers.html">
+                                <a href="ceiling-fan-manufacturer-delhi.html">
                                     Ceiling Fans & Coolers
                                 </a>
                             </li>
@@ -597,26 +600,8 @@ No flames, no fuss — just instant heat, precise temperature control, and effor
                             </li>
 
                             <li>
-                                <a href="kitchen-essentials.html">
-                                    Kitchen Essentials
-                                </a>
-                            </li>
-
-                            <li>
-                                <a href="induction-cooktops.html">
-                                    Induction Cooktops
-                                </a>
-                            </li>
-
-                            <li>
-                                <a href="infrared-cooktops.html">
-                                    Infrared Cooktops
-                                </a>
-                            </li>
-
-                            <li>
-                                <a href="products.html">
-                                    View All Products
+                                <a href="home-appliances.html">
+                                    Home Appliances
                                 </a>
                             </li>
 
@@ -761,6 +746,44 @@ No flames, no fuss — just instant heat, precise temperature control, and effor
 	<!-- <script src="js/bootstrap.bundle.min.js"></script> -->
 	<script src="js/tiny-slider.js"></script>
 	<script src="js/custom.js"></script>
+	<script>
+		
+ // Frendz Forever Back To Top Button
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const backToTop = document.getElementById("ffBackToTop");
+
+    if (!backToTop) return;
+
+    function toggleBackToTop() {
+
+        backToTop.classList.toggle(
+            "show",
+            window.scrollY > 300
+        );
+
+    }
+
+    window.addEventListener("scroll", toggleBackToTop, {
+        passive: true
+    });
+
+    toggleBackToTop();
+
+    backToTop.addEventListener("click", function () {
+
+        window.scrollTo({
+            top: 0,
+            behavior: window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches ? "instant" : "smooth"
+        });
+
+    });
+
+});
+	</script>
 
 </body>
 

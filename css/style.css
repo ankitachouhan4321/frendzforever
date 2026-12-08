@@ -824,6 +824,11 @@ textarea {
   font-family: 'Poppins', sans-serif;
 }
 
+.tf-header .head-first{
+    display: none;
+}
+
+
 .tf-header-inner {
   min-height: 76px;
   padding: 0 34px;
@@ -3032,7 +3037,7 @@ footer end */
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    /* object-fit: cover; */
     transition: transform 0.5s ease;
 }
 

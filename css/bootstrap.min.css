@@ -12216,5 +12216,17 @@ fieldset:disabled .btn {
 }
 .counter {
     font-size: 33px}
+
+}
+
+@media (max-width:992px) {
+    .tf-header .head-first{
+    display: block;
+}
+
+ .tf-header .head-sec{
+    display: none;
+}
+
     
 }
